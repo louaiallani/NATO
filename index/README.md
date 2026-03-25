@@ -1,4 +1,4 @@
-# nato
+# NATO
 
 Interactive 3D network map for exploring Euro-Atlantic defense intelligence relationships across national agencies, NATO structures, and EU entities.
 
