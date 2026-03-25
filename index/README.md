@@ -1,10 +1,10 @@
-# NATO
+# Euro-Atlantic defense intelligence relationships
 
 Interactive 3D network map for exploring Euro-Atlantic defense intelligence relationships across national agencies, NATO structures, and EU entities.
 
 ## Overview
 
-`nato` is a browser-based visualization built with `Three.js` and `3d-force-graph`.
+Browser-based visualization built with `Three.js` and `3d-force-graph`.
 It helps users inspect how intelligence organizations connect, where information flows, and which cross-alliance links are more constrained.
 
 ## Features
